@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #111111;
+  --brand-accent: #6366f1;
+  --brand-muted: #6b7280;
+  --brand-light: #f9fafb;
+  --brand-border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #ffffff;
+  color: #111111;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-primary text-white px-6 py-3 text-sm font-medium tracking-wide hover:bg-gray-800 transition-colors duration-200 rounded-none;
+  }
+  .btn-outline {
+    @apply border border-brand-primary text-brand-primary px-6 py-3 text-sm font-medium tracking-wide hover:bg-brand-primary hover:text-white transition-colors duration-200 rounded-none;
+  }
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+  .product-card {
+    @apply bg-white border border-brand-border hover:border-gray-400 transition-colors duration-200;
+  }
+}
